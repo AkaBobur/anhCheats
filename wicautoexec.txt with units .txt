@@ -1,0 +1,96 @@
+camerafreedom 1
+setcameracollisionnone 1
+Ex3DRenderClouds 0
+
+//bind shift+k camerahighfov 120
+camerahighfov 79
+//bind shift+j camerahighfov 22
+
+bind ctrl+z cameramaxheight 15000; cameralowmovespeed 350
+bind shift+z cameramaxheight 1000; cameralowmovespeed 8.5
+
+admin eaglesix
+//bind ctrl+t time.scale 0 //pause time with ctrl+z key
+//bind ctrl+x time.scale 0.2 //slow motion time
+//bind ctrl+c time.scale 1 //normal time
+//bind ctrl+v time.scale 5 // fast forward
+
+////// anhCheats ------------------------------------------
+bind ctrl+r py import anhCheats
+
+////// anhViewer ------------------------------------------
+bind ctrl+e py import anhViewer
+bind ctrl+q py anhViewer.Toggle()
+
+////// WICViewer ------------------------------------------
+//py import wic_viewer
+//bind ctrl+w py wic_viewer.TogglePyViewer()
+
+//// LOS -----------
+// Toggle full line-of-sight on the whole map.
+bind ctrl+k py anhCheats.ToggleLos()
+
+//// TA ------------
+// Set the player TA points to 999.
+bind alt+n py anhCheats.AddTAPoints( 999 )
+
+//// RP ------------
+// Set the player RP points to 9999.
+bind alt+m py anhCheats.AddRP( 9999 )
+
+
+//// Units ---------
+bind 1 py anhCheats.CreateUnits( 'US_M60A3', 'US_M1A2_Abrams', 'NATO_Leopard2A6', 'US_Tank_Abrahms', 'RU_T90', 'RU_T80U_Human', 'RU_T80U', 'USSR_T62' )
+bind 2 py anhCheats.CreateUnits( 'RU_KornetD', 'US_Stryker_TOW', 'US_Bradley_APC', 'USSR_Bmp_3', 'US_Stryker_ICV', 'US_M1097_Avenger' )
+bind 3 py anhCheats.CreateUnits( 'US_AAVP7A1', 'US_LAV_AD', 'RU_SprutSD', 'RU_BMP3M', 'USSR_Btr80' )
+bind 4 py anhCheats.CreateUnits( 'US_MIM104_Patriot' , 'US_MIM104_Patriot_PAC2', 'US_MIM104_Patriot_PAC3', 'US_M902_PAC3x16', 'US_M903_MSE' )
+bind 5 py anhCheats.CreateUnits( 'RU_S300', 'RU_S300_48N6E', 'RU_SA22_Pantsir', 'RU_SA15_Tor_M1', 'USSR_SA13_Gopher', 'USSR_ZSU_Shilka' )
+bind 6 py anhCheats.CreateUnits( 'US_M270', 'US_M142', 'ROK_K9' )
+bind 7 py anhCheats.CreateUnits( 'USSR_9k58_Smerch', 'RU_BM21', 'USSR_2S7_Pion' )
+bind 8 py anhCheats.CreateUnits( 'NATO_MEADS_MFCR', 'US_TPQ53', 'US_IFPC_MML' )
+bind 9 py anhCheats.CreateUnits( 'RU_64N6', 'RU_76N6' )
+bind 0 py anhCheats.CreateUnits( 'US_BMDS_RADAR' )
+
+bind shift+1 py anhCheats.CreateUnits( 'IL_IronDome_TEL' )
+bind shift+2 py anhCheats.CreateUnits( 'IL_Spike_NLOS' )
+bind shift+3 py anhCheats.CreateUnits( 'US_DDG87' )
+bind shift+4 py anhCheats.CreateUnits( 'US_FARP', 'RU_FARP')
+bind shift+5 py anhCheats.CreateUnits( 'US_CRAM' )
+//bind shift+6 py anhCheats.CreateUnits( 'US_MQ1_Predator' )
+//bind shift+7 py anhCheats.CreateUnits( 'TEST_CM' )
+//bind shift+8 py anhCheats.CreateUnits( 'RU_Tu142' )
+
+bind ctrl+1 py anhCheats.CreateUnits( 'USSR_S300_AIC', 'US_MIM104_Patriot_AIC' )
+//'RU_TEL_48N6_AIC', 'US_TEL_PAC2_AIC'
+bind ctrl+2 py anhCheats.CreateUnits( 'US_RADAR_AIC', 'RU_30N6_AIC', 'RU_64N6_AIC', 'RU_76N6_AIC' )
+bind ctrl+3 py anhCheats.CreateUnits( 'RU_9K79_Tochka', 'RU_9K79_Tochka_Nuke', 'RU_9K720_Iskander', 'RU_CM_Launcher', 'RU_P800', 'OPFOR_Zelzal', 'OPFOR_Shahab', 'OPFOR_Hwasong7' )
+bind ctrl+4 py anhCheats.CreateUnits( 'US_ATACMS_Launcher' )
+// 'US_ATACMS_Launcher', 'US_CM_Launcher', 'US_CM_Launcher_Nuke', 'US_M270_AIC', 'USSR_9k58_Smerch_AIC', 'US_TEL_PAC3_AIC',
+
+bind alt+1 py anhCheats.CreateUnits( 'TEST_F22' )
+bind alt+2 py anhCheats.CreateUnits( 'TEST_Su27' )
+bind alt+3 py anhCheats.CreateUnits( 'TEST_A10' )
+bind alt+4 py anhCheats.CreateUnits( 'US_F22' )
+bind alt+5 py anhCheats.CreateUnits( 'RU_Su27' )
+bind alt+6 py anhCheats.CreateUnits( 'US_A10' )
+bind alt+7 py anhCheats.CreateUnits( 'US_F16' )
+bind alt+8 py anhCheats.CreateUnits( 'RU_Su25' )
+bind alt+9 py anhCheats.CreateUnits( 'RU_Su35' )
+bind alt+0 py anhCheats.CreateUnits( 'RU_Su25_2' )
+
+//bind f1 AerialRecon
+#alias AerialRecon tactical_aid; select_cat_1; shortcut_1
+//bind f2 Air2Air
+#alias Air2Air tactical_aid; select_cat_2; shortcut_4; shortcut_4; shortcut_4
+//bind f3 Tankbuster
+#alias Tankbuster tactical_aid; select_cat_2; shortcut_2; shortcut_2; shortcut_2
+//bind f5 Airbornes
+#alias Airbornes tactical_aid; select_cat_1; shortcut_2; shortcut_2; shortcut_2
+//bind f6 Jeepdrops
+#alias Jeepdrops tactical_aid; select_cat_1; shortcut_3; shortcut_3; shortcut_3
+//bind f7 Tankdrops
+#alias Tankdrops tactical_aid; select_cat_1; shortcut_4; shortcut_4; shortcut_4
+//bind f9 HeavyAirSupport
+#alias HeavyAirSupport tactical_aid; select_cat_2; shortcut_6; shortcut_6; shortcut_6
+//bind f10 Cluster
+#alias Cluster tactical_aid; select_cat_3; shortcut_2; shortcut_2; shortcut_2

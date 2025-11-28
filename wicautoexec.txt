@@ -1,0 +1,47 @@
+//
+// Place this file in
+// C:\Users\%USERNAME%\My Documents\World in Conflict\
+//
+
+CameraFreedom 1
+CameraMaxHeight 7000
+
+
+Ex3DRenderClouds 0
+
+
+bind f1 AerialRecon
+alias AerialRecon tactical_aid; select_cat_1; shortcut_1
+
+
+bind f2 Air2Air
+alias Air2Air tactical_aid; select_cat_2; shortcut_4; shortcut_4; shortcut_4
+
+
+bind f3 Tankbuster
+alias Tankbuster tactical_aid; select_cat_2; shortcut_2; shortcut_2; shortcut_2
+
+
+bind f5 Airbornes
+alias Airbornes tactical_aid; select_cat_1; shortcut_2; shortcut_2; shortcut_2
+
+
+bind f6 Jeepdrops
+alias Jeepdrops tactical_aid; select_cat_1; shortcut_3; shortcut_3; shortcut_3
+
+
+bind f7 Tankdrops
+alias Tankdrops tactical_aid; select_cat_1; shortcut_4; shortcut_4; shortcut_4
+
+
+bind f9 HeavyAirSupport
+alias HeavyAirSupport tactical_aid; select_cat_2; shortcut_6; shortcut_6; shortcut_6
+
+
+bind f10 Cluster
+alias Cluster tactical_aid; select_cat_3; shortcut_2; shortcut_2; shortcut_2
+
+
+
+CameraFreedom 1
+CameraMaxHeight 7000

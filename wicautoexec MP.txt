@@ -1,0 +1,6 @@
+// To enable a command, remove the slashes '//' at the beginning of the line
+//camerafreedom 1
+//cameramaxheight 350
+//ex3drenderclouds 0
+//setfogdistances 1 1 1 1
+//show_all_health_markers
